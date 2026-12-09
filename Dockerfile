@@ -1,4 +1,4 @@
-FROM python:3.15.2-alpine
+FROM python:3.15.3-alpine
 
 # Create a non-root user and set the working directory
 RUN adduser -D appuser
